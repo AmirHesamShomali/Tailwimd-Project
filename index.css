@@ -1,0 +1,18 @@
+@font-face {
+    font-family: "vazir";
+    src: url("/fonts/vazir/Farsi-Digits/Vazir-Regular-FD.eot"),
+    url("/fonts/vazir/Farsi-Digits/Vazir-Regular-FD.woff"),
+    url("/fonts/vazir/Farsi-Digits/Vazir-Regular-FD.woff2");
+}
+.background
+{
+    background-image: url("/images/payment_landing.png");
+}
+.background2
+{
+    background-image: url("/images/1.jpg");
+}
+.background3
+{
+    background-image: url("/images/2.jpg");
+}
