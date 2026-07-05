@@ -26,5 +26,5 @@ filimo-Tailwind/
 ├── images/
 ├── index.html
 └── index.css
-## Resault
+
 <img src="Demo.gif" alt="">
