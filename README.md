@@ -27,4 +27,4 @@ filimo-Tailwind/
 ├── index.html
 └── index.css
 ##Resault
-![Project Demo](Demo.gif)
+<img src="/Demo.gif" alt="demo">
